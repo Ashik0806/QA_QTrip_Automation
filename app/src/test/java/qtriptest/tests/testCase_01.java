@@ -1,13 +1,14 @@
 package qtriptest.tests;
 
 import qtriptest.DP;
+import qtriptest.DriverSingleton;
 import qtriptest.pages.HomePage;
 import qtriptest.pages.LoginPage;
 import qtriptest.pages.RegisterPage;
 import java.net.MalformedURLException;
-import java.net.URL;
-import org.openqa.selenium.remote.BrowserType;
-import org.openqa.selenium.remote.DesiredCapabilities;
+// import java.net.URL;
+// import org.openqa.selenium.remote.BrowserType;
+// import org.openqa.selenium.remote.DesiredCapabilities;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.Assert;
 import org.testng.annotations.BeforeSuite;
@@ -27,12 +28,13 @@ public class testCase_01 {
    @BeforeSuite(alwaysRun = true, enabled = true)
    public static void createDriver() throws MalformedURLException {
        //driver = DriverSingleton.getDriverInstance("chrome");
-       final DesiredCapabilities capabilities = new DesiredCapabilities();
-        capabilities.setBrowserName(BrowserType.CHROME);
-        driver = new RemoteWebDriver(new URL("http://localhost:8082/wd/hub"), capabilities);
-        System.out.println("Create Divder");
-        driver.manage().window().maximize();
-        
+    //    final DesiredCapabilities capabilities = new DesiredCapabilities();
+    //     capabilities.setBrowserName(BrowserType.CHROME);
+    //     driver = new RemoteWebDriver(new URL("http://localhost:8082/wd/hub"), capabilities);
+    //     System.out.println("Create Divder");
+    //     driver.manage().window().maximize();
+        logStatus("driver", "Initializing driver", "Started");
+       driver=DriverSingleton.getDriverInstance("chrome");
        logStatus("driver", "Initializing driver", "Success");
    }
    
