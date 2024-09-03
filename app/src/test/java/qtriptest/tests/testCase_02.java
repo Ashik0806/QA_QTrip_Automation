@@ -1,4 +1,4 @@
-// package qtriptest.tests;
+package qtriptest.tests;
 
 import qtriptest.DP;
 import qtriptest.DriverSingleton;

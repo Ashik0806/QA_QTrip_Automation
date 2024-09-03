@@ -45,5 +45,4 @@ out/
 /.nb-gradle/
 
 ### VS Code ### - needed for debugging
-# .vscode/pawns-cli
-pawns-cli
+# .vscode/

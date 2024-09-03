@@ -2,10 +2,12 @@ package qtriptest.tests;
 
 import qtriptest.DP;
 import qtriptest.DriverSingleton;
+import qtriptest.ReportSingleton;
 import qtriptest.pages.HomePage;
 import qtriptest.pages.LoginPage;
 import qtriptest.pages.RegisterPage;
 import java.net.MalformedURLException;
+import com.relevantcodes.extentreports.ExtentReports;
 // import java.net.URL;
 // import org.openqa.selenium.remote.BrowserType;
 // import org.openqa.selenium.remote.DesiredCapabilities;
@@ -36,6 +38,8 @@ public class testCase_01 {
         logStatus("driver", "Initializing driver", "Started");
        driver=DriverSingleton.getDriverInstance("chrome");
        logStatus("driver", "Initializing driver", "Success");
+       //ReportSingleton r1 = ReportSingleton.getReportInstance();
+      // ReportSingleton.getReportInstance();
    }
    
    @Test(dataProvider = "DatasetsforQTrip", dataProviderClass =DP.class, enabled = true, description = "verify Login flow" , priority = 1, groups={"Login Flow"})
